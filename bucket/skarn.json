@@ -1,5 +1,5 @@
 {
-    "version": "0.37.0",
+    "version": "0.38.0",
     "description": "AI session security scanner with built-in session search",
     "homepage": "https://getskarn.com",
     "license": "Proprietary",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v0.37.0/skarn-x86_64-windows.exe#/skarn.exe",
-            "hash": "6a7477dd58b4abbea2c14e59ca55f1219e84add849a6f781a3f41c84385a1aae"
+            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v0.38.0/skarn-x86_64-windows.exe#/skarn.exe",
+            "hash": "47f9000cb24fff01af545b3fa3dc59dd1c91fc1a10b0c286834ebb68d529b5bc"
         },
         "arm64": {
-            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v0.37.0/skarn-aarch64-windows.exe#/skarn.exe",
-            "hash": "95271747303ebb36dea96ac3622a0cf6c2743e454c8a856dc5d97529b77c0be2"
+            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v0.38.0/skarn-aarch64-windows.exe#/skarn.exe",
+            "hash": "6c531e04bf9d6a6e0973937fd9f5af6abe2fbed14af9a7b85cfe7e308bf3fced"
         }
     },
     "bin": "skarn.exe",
