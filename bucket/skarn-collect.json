@@ -1,0 +1,35 @@
+{
+    "version": "1.1.0",
+    "description": "Receive fleet drops from enrolled machines",
+    "homepage": "https://getskarn.com",
+    "license": "Proprietary",
+    "notes": [
+        "Run skarn-collect --version to check the installed version."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-collect-x86_64-windows.exe#/skarn-collect.exe",
+            "hash": "3ad890f1c6c6ebedca938dbd933634f4644deda5a4442dc84397431fa23e2104"
+        },
+        "arm64": {
+            "url": "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-collect-aarch64-windows.exe#/skarn-collect.exe",
+            "hash": "8ba1c59ea7cc49faa999e996d896f1c707ce4ad746119c8227231533e62a2ffb"
+        }
+    },
+    "bin": "skarn-collect.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/skarn-security/skarn-dist/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v(?<version>[\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-collect-x86_64-windows.exe#/skarn-collect.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-collect-aarch64-windows.exe#/skarn-collect.exe"
+            }
+        }
+    }
+}
