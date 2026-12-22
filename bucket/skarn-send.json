@@ -1,0 +1,60 @@
+{
+    "version": "1.1.0",
+    "description": "Send fleet drops to your collector",
+    "homepage": "https://getskarn.com",
+    "license": "Proprietary",
+    "notes": [
+        "Run skarn-send join --collector URL to enroll."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-send-x86_64-windows.exe#/skarn-send.exe",
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-sendw-x86_64-windows.exe#/skarn-sendw.exe",
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-x86_64-windows.exe#/skarn.exe"
+            ],
+            "hash": [
+                "b6391d584ef21c050030d9f197ab896d3f0347f3837fd6942b94f22b73d8613e",
+                "d942f0f28e9912df829a31461456d5e1d30fc35ed08fbaa27f241d00099d5018",
+                "e6585f792326b18cdc05e1a991bcd494f992d7ea9beedd6efad42bccc6a80b12"
+            ]
+        },
+        "arm64": {
+            "url": [
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-send-aarch64-windows.exe#/skarn-send.exe",
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-sendw-aarch64-windows.exe#/skarn-sendw.exe",
+                "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-aarch64-windows.exe#/skarn.exe"
+            ],
+            "hash": [
+                "1912d9456593e957e5a8f19141c341c152b0004ccc3bd6a3104ab24c94727680",
+                "824e4930fc94ffe74048e97db436529eb8f5d7f3f921ae165ea5f8e0887ef45c",
+                "1b92756d5ec5624236d77b8adcc8626a8eb4ac22f38ded4d3cb71cb5ea3966ea"
+            ]
+        }
+    },
+    "bin": "skarn-send.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/skarn-security/skarn-dist/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v(?<version>[\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": [
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-send-x86_64-windows.exe#/skarn-send.exe",
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-sendw-x86_64-windows.exe#/skarn-sendw.exe",
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-x86_64-windows.exe#/skarn.exe"
+                ]
+            },
+            "arm64": {
+                "url": [
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-send-aarch64-windows.exe#/skarn-send.exe",
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-sendw-aarch64-windows.exe#/skarn-sendw.exe",
+                    "https://github.com/skarn-security/skarn-dist/releases/download/v$version/skarn-aarch64-windows.exe#/skarn.exe"
+                ]
+            }
+        }
+    },
+    "depends": "skarn/skarn"
+}
